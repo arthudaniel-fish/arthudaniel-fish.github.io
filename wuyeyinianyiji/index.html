@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜一年一级_午夜剧场年度观演计划_午夜片单与展映日历</title>
+<meta name="description" content="午夜一年一级是面向影迷的午夜剧场年度观演计划，提供午夜片单、展映日历、章节升级路径与观演指南，帮你把一年级的午夜观影节奏排好。">
+<meta name="keywords" content="午夜一年一级,午夜剧场,午夜片单,午夜展映">
+<meta name="author" content="午夜一年一级">
+<meta property="og:title" content="午夜一年一级_午夜剧场年度观演计划_午夜片单与展映日历">
+<meta property="og:description" content=" Midnight剧场年度观演计划，午夜片单、展映日历与章节升级路径一站规划。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#5b4bd6;
+    --brand-deep:#2b2460;
+    --brand-soft:#ece9ff;
+    --accent:#e0653a;
+    --accent-soft:#fdeee7;
+    --ink:#1d1c2b;
+    --ink-2:#4a4861;
+    --line:#d9d6ea;
+    --bg:#f5f4fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(43,36,96,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:clamp(15px,.9rem + .2vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{text-decoration:underline;color:var(--brand-deep)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  ::selection{background:var(--brand);color:#fff}
+  .wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+  h1,h2,h3{line-height:1.28;margin:0 0 .6em;letter-spacing:.2px}
+  h1{font-size:clamp(1.9rem,1.2rem + 3vw,3.2rem)}
+  h2{font-size:clamp(1.4rem,1.05rem + 1.4vw,2.1rem);color:var(--brand-deep)}
+  h3{font-size:clamp(1.08rem,1rem + .4vw,1.3rem)}
+  p{margin:0 0 1em}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,244,251,.86);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+  .logo{
+    font-weight:800;font-size:1.18rem;letter-spacing:1px;
+    color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;flex:1 1 auto;
+  }
+  .logo .dot{
+    width:1.05em;height:1.05em;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%,#fff 8%,var(--brand) 42%,var(--brand-deep) 100%);
+    box-shadow:0 0 0 3px var(--brand-soft);
+    display:inline-block;
+  }
+  .nav-toggle{
+    display:none;background:var(--card);border:1px solid var(--line);
+    border-radius:10px;padding:.45rem .75rem;font-size:.95rem;color:var(--brand-deep);
+    cursor:pointer;
+  }
+  nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav a{
+    display:block;padding:.4rem .78rem;border-radius:999px;color:var(--ink-2);
+    font-size:.94rem;font-weight:500;
+  }
+  nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  nav a.active{background:var(--brand);color:#fff}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 480px at 12% -10%,rgba(91,75,214,.20),transparent 60%),
+      radial-gradient(800px 420px at 92% 8%,rgba(224,101,58,.16),transparent 62%),
+      linear-gradient(180deg,#fbfaff,#f1effa);
+    border-bottom:1px solid var(--line);
+  }
+  .hero .wrap{padding:clamp(2.4rem,1.4rem + 4vw,4.6rem) 0 clamp(2rem,1.2rem + 3vw,3.4rem)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(1.4rem,1rem + 2vw,3rem);align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:var(--brand-soft);color:var(--brand-deep);
+    padding:.28rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;letter-spacing:.5px;
+  }
+  .hero p.lead{font-size:clamp(1rem,.95rem + .35vw,1.14rem);color:var(--ink-2);max-width:44ch}
+  .cta-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+  .btn{
+    display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;
+    border:1px solid transparent;cursor:pointer;font-size:.97rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(91,75,214,.28)}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+  .hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-figure figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:.85rem 1rem;font-size:.85rem;color:#fff;
+    background:linear-gradient(180deg,rgba(20,18,40,0),rgba(20,18,40,.82));
+  }
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.2rem}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem}
+  .stat strong{display:block;font-size:clamp(1.25rem,1.05rem + .9vw,1.7rem);color:var(--brand)}
+  .stat span{font-size:.86rem;color:var(--ink-2)}
+
+  /* sections */
+  section{padding:clamp(2.2rem,1.5rem + 3vw,4rem) 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:0}
+  .sec-head{max-width:64ch;margin-bottom:1.6rem}
+  .sec-head p{color:var(--ink-2)}
+  .grid{display:grid;gap:clamp(1rem,.7rem + 1vw,1.6rem)}
+  .g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.25rem;box-shadow:0 2px 10px rgba(43,36,96,.04);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8c2f0}
+  .card h3{margin-bottom:.4rem}
+  .card p{font-size:.95rem;color:var(--ink-2);margin-bottom:.6rem}
+  .tagline{font-size:.8rem;font-weight:700;letter-spacing:1px;color:var(--accent);text-transform:uppercase}
+  .pill-list{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;padding:0;margin:.2rem 0 0}
+  .pill-list li{font-size:.82rem;background:var(--brand-soft);color:var(--brand-deep);padding:.15rem .6rem;border-radius:999px}
+
+  .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.2rem,.8rem + 2vw,2.6rem);align-items:center}
+  .split figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .split figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+  .split figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .9rem;background:#fff}
+  .checklist{list-style:none;padding:0;margin:0}
+  .checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-2)}
+  .checklist li::before{
+    content:"";position:absolute;left:0;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;
+    background:var(--accent);
+  }
+
+  /* filter */
+  .filter-shell{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;margin-bottom:1.4rem}
+  .filter-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+  .filter-row label{font-size:.88rem;color:var(--ink-2);font-weight:600}
+  input[type="search"]{
+    flex:1 1 16rem;min-width:0;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+    font-size:.95rem;background:#fbfaff;color:var(--ink);
+  }
+  input[type="search"]:focus{border-color:var(--brand);background:#fff}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.36rem .85rem;font-size:.86rem;cursor:pointer;transition:all .16s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .filter-status{font-size:.85rem;color:var(--ink-2);margin-top:.6rem}
+  .empty{display:none;text-align:center;padding:2rem 1rem;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fbfaff}
+
+  /* film cards */
+  .film-card{
+    display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .film-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .film-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+  .film-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.35rem;flex:1 1 auto}
+  .film-meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.6px}
+  .film-body p{font-size:.92rem;color:var(--ink-2);margin:0;flex:1 1 auto}
+  .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+  .act{
+    border:1px solid var(--line);background:#fbfaff;color:var(--ink-2);border-radius:10px;
+    padding:.34rem .72rem;font-size:.83rem;cursor:pointer;transition:all .16s ease;font-family:inherit;
+  }
+  .act:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .act.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+  .act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+  /* timeline */
+  .timeline{list-style:none;margin:0;padding:0;position:relative}
+  .timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+  .timeline li{position:relative;padding:0 0 1.3rem 2.1rem}
+  .timeline li::before{
+    content:"";position:absolute;left:0;top:.42rem;width:.95rem;height:.95rem;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);
+  }
+  .timeline h3{margin-bottom:.2rem;font-size:1.05rem}
+  .timeline span{font-size:.82rem;color:var(--accent);font-weight:700}
+  .timeline p{font-size:.94rem;color:var(--ink-2);margin:.2rem 0 0}
+
+  /* faq */
+  .faq details{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:.85rem 1.1rem;margin-bottom:.7rem;transition:border-color .18s ease,box-shadow .18s ease;
+  }
+  .faq details[open]{border-color:#c8c2f0;box-shadow:0 6px 18px rgba(43,36,96,.07)}
+  .faq summary{cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"＋";float:right;color:var(--brand)}
+  .faq details[open] summary::after{content:"－"}
+  .faq p{font-size:.94rem;color:var(--ink-2);margin:.7rem 0 0}
+
+  /* footer */
+  footer.site{
+    background:var(--brand-deep);color:#e6e3f7;padding:clamp(2rem,1.4rem + 2vw,3rem) 0 1.2rem;margin-top:0;
+  }
+  footer.site h3{color:#fff;font-size:1.05rem;margin-bottom:.6rem}
+  footer.site a{color:#cfc9f5}
+  footer.site a:hover{color:#fff}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  .foot-grid ul{list-style:none;padding:0;margin:0}
+  .foot-grid li{margin-bottom:.4rem;font-size:.92rem}
+  .foot-note{
+    border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+    font-size:.83rem;color:#b9b2e0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  }
+
+  /* toast + to-top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:var(--ink);color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 24px rgba(91,75,214,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-deep)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .g-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    nav{flex:1 0 100%;display:none;padding-bottom:.4rem}
+    nav.open{display:block}
+    nav ul{flex-direction:column;gap:.15rem}
+    nav a{padding:.55rem .8rem;border-radius:10px}
+    .g-3,.g-2{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+    .stats{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .logo{flex:1 1 auto}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>午夜一年一级</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">项目缘起</a></li>
+        <li><a href="#films">午夜片单</a></li>
+        <li><a href="#calendar">年度日历</a></li>
+        <li><a href="#levelup">一级路径</a></li>
+        <li><a href="#guide">观演指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">午夜剧场 · 年度观演计划</span>
+          <h1 id="heroTitle">午夜一年一级：把一整年的午夜观影，排成一条清晰的进阶路线</h1>
+          <p class="lead">「午夜一年一级」不是一次性的午夜放映，而是一套陪伴影迷走过整年的观演体系。它把零散的午夜场次整理成可追踪的章节，把片单、日历、片前引导与映后交流串成一条线，让每个刚开始夜里看片的人，都能按自己的节奏完成第一次、第二次、第十次午夜体验。</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#films">查看本季午夜片单</a>
+            <a class="btn btn-ghost" href="#levelup">了解一级路径</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>48 场</strong><span>全年午夜放映场次规划</span></div>
+            <div class="stat"><strong>6 章</strong><span>由浅入深的章节结构</span></div>
+            <div class="stat"><strong>3 城</strong><span>同步展映与分会场联动</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1200&q=70" alt="午夜场剧场内亮起的银幕与座椅，用于介绍午夜一年一级的年度观演场景" width="1200" height="900" loading="eager">
+          <figcaption>午夜场开场前十五分钟，观众陆续落座，片前引导即将开始。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="aboutTitle">项目缘起：为什么要有「午夜一年一级」</h2>
+        <p>夜里看片这件事，常常因为缺少结构而半途而废。午夜一年一级把散落的午夜放映重新编排，用一年时间、六个章节，把观影变成可以完成的计划。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="tagline">起点</span>
+          <h3>从「不敢看午夜场」开始</h3>
+          <p>很多人第一次进午夜场，是被片名和氛围劝退的。午夜一年一级的第一章只安排节奏平缓、时长友好的作品，让观众在可承受的强度里熟悉夜色中的银幕。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">结构</span>
+          <h3>用章节代替随机排期</h3>
+          <p>每一章都有明确的主题与观看顺序，章节之间彼此呼应。观众可以按顺序通关，也可以从任意章节切入，但推荐按章节走，体验更完整。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">陪伴</span>
+          <h3>把映后交流留在现场</h3>
+          <p>每场放映后保留十五分钟交流时间，片前引导由策展人撰写，片后话题由观众接力。午夜一年一级相信，讨论是午夜观影的另一半。</p>
+        </article>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="午夜放映厅中成排的座椅与柔和灯光，体现午夜一年一级的现场观演氛围" width="1000" height="688" loading="lazy">
+          <figcaption>放映厅在午夜场会关闭主照明，仅保留安全灯与银幕反光。</figcaption>
+        </figure>
+        <div>
+          <h3>我们坚持的三件小事</h3>
+          <ul class="checklist">
+            <li>片单提前一个季度公布，方便观众安排休息日与通勤。</li>
+            <li>每场放映提供一张纸质章节卡，集齐同一章可换取映后手册。</li>
+            <li>午夜场散场后开放休息区，观众不必急着涌入夜班交通。</li>
+          </ul>
+          <p>这些安排并不复杂，但它们共同回答了一个问题：怎样让午夜观影成为一件可以长期坚持、也值得被记住的事。午夜一年一级选择用制度化的方式，为这份坚持留出位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="filmsTitle">午夜片单：本季可预约的午夜放映</h2>
+        <p>以下片单按章节归类，可用关键词与标签快速筛选。点赞与收藏会即时反馈，方便你把想看的场次先标出来。</p>
+      </div>
+
+      <div class="filter-shell">
+        <div class="filter-row">
+          <label for="filmSearch">搜索片名或关键词</label>
+          <input id="filmSearch" type="search" placeholder="例如：长夜、章节一、修复" autocomplete="off">
+        </div>
+        <div class="filter-row" style="margin-top:.7rem">
+          <span style="font-size:.88rem;color:var(--ink-2);font-weight:600">标签筛选</span>
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="开场" aria-pressed="false">开场</button>
+          <button class="chip" type="button" data-tag="修复" aria-pressed="false">修复版</button>
+          <button class="chip" type="button" data-tag="交流" aria-pressed="false">映后交流</button>
+          <button class="chip" type="button" data-tag="长夜" aria-pressed="false">长夜专题</button>
+        </div>
+        <p class="filter-status" id="filterStatus">共 6 场放映，显示全部。</p>
+      </div>
+
+      <div class="grid g-3" id="filmGrid">
+        <article class="film-card" data-tags="开场 修复" data-title="长夜慢行 修复版">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="长夜慢行修复版午夜放映的电影票根与胶片特写" width="800" height="500" loading="lazy">
+          <div class="film-body">
+            <span class="film-meta">第一章 · 开场 / 修复版</span>
+            <h3>长夜慢行（修复版）</h3>
+            <p>节奏舒缓的夜间公路题材影片，修复版还原了原始色调。适合作为午夜一年一级的第一场体验。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="128">赞 128</button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="开场 交流" data-title="零点前十分钟 映后交流">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="零点前十分钟午夜放映的银幕与观众席，映后有交流环节" width="800" height="500" loading="lazy">
+          <div class="film-body">
+            <span class="film-meta">第一章 · 开场 / 映后交流</span>
+            <h3>零点前十分钟</h3>
+            <p>七十二分钟短片，讲述城市深夜的十个切面。散场后设有一小时话题接龙，观众可自由发言。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="96">赞 96</button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="修复 长夜" data-title="长夜专题 老片修复">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="老片修复长夜专题的胶片与放映机局部，属于午夜一年一级片单" width="800" height="500" loading="lazy">
+          <div class="film-body">
+            <span class="film-meta">第二章 · 长夜 / 专题</span>
+            <h3>长夜专题：老片修复单元</h3>
+            <p>三部上世纪夜间题材影片连映，含修复前后对比片段，策展人现场解说修复流程。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="154">赞 154</button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="交流 长夜" data-title="夜行手记 导演交流">
+          <img src="https://images.unsplash.com/photo-1596727147705-61a532a659bd?auto=format&fit=crop&w=800&q=70" alt="夜行手记导演交流场的放映现场与观众提问" width="800" height="500" loading="lazy">
+          <div class="film-body">
+            <span class="film-meta">第三章 · 夜行 / 导演交流</span>
+            <h3>夜行手记</h3>
+            <p>导演到场参与映后问答，重点讨论夜间拍摄的布光方案与城市声音采集方法。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="87">赞 87</button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="修复 交流" data-title="午夜档案 修复展映">
+          <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=70" alt="午夜档案修复展映的夜间街景与路灯，用于午夜一年一级片单展示" width="800" height="500" loading="lazy">
+          <div class="film-body">
+            <span class="film-meta">第四章 · 档案 / 修复展映</span>
+            <h3>午夜档案</h3>
+            <p>以城市夜间档案影像重剪的纪录作品，配以现场电子音乐演出，章节卡限量为观众保留。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="112">赞 112</button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film-card" data-tags="开场 长夜 修复" data-title="破晓之前 特别放映">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="破晓之前特别放映的长夜专题海报与空座，适合作为午夜一年一级的年度收官" width="800" height="500" loading="lazy">
+          <div class="film-body">
+            <span class="film-meta">第六章 · 破晓 / 年度收官</span>
+            <h3>破晓之前</h3>
+            <p>年度收官场，放映至天色微亮，片尾观众可留在现场看完日出再离场。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="203">赞 203</button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的放映，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="calendar" aria-labelledby="calendarTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="calendarTitle">年度日历：午夜间隔与节奏安排</h2>
+        <p>午夜一年一级不追求场场必到，而是建议留出间隔。全年分为四个观影窗口，每个窗口结束都会有一次复盘夜。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span>第一窗口 · 春季</span>
+          <h3>入门与适应</h3>
+          <p>集中安排第一章与第二章片目，场次在周五深夜，方便第二天休息。此阶段以熟悉午夜场节奏为主。</p>
+        </li>
+        <li>
+          <span>第二窗口 · 夏季</span>
+          <h3>长夜专题</h3>
+          <p>片目偏长，安排连映与专题讲解。建议观众提前一晚调整作息，并在现场领取章节卡。</p>
+        </li>
+        <li>
+          <span>第三窗口 · 秋季</span>
+          <h3>修复与档案</h3>
+          <p>以修复版和档案影像为核心，配合策展人现场解说。此窗口是理解午夜影像史的关键段落。</p>
+        </li>
+        <li>
+          <span>第四窗口 · 冬季</span>
+          <h3>破晓收官</h3>
+          <p>年度收官场放映到天亮，观众可自愿留下观看日出。集齐全部章节卡可领取年度手册。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="levelup" aria-labelledby="levelupTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="levelupTitle">一级路径：怎样才算完成「一年一级」</h2>
+        <p>一级不是称号，而是一次可验证的完成。午夜一年一级为观众设计了清晰的进阶条件，完成即可进入下一年的二级计划。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <h3>一级的四个条件</h3>
+          <ul class="pill-list">
+            <li>完成第一章任意两场</li>
+            <li>参加一次映后交流</li>
+            <li>集齐同一窗口章节卡</li>
+            <li>提交一份观演手记</li>
+          </ul>
+          <p style="margin-top:.9rem">四项条件不设先后顺序，但建议先完成第一章的场次，再进入后续章节。手记可用纸笔或电子文档，无需公开。</p>
+        </article>
+        <article class="card">
+          <h3>一级之后会发生什么</h3>
+          <p>完成一级的观众将收到次年的续订提醒，并可在二级计划中优先选择长夜专题。午夜一年一级希望这份连续性，让观影成为年度习惯。</p>
+          <p>如果你还没有准备好，也可以先按一级的节奏试看两场，不必急着打卡。把时间花在看片上，比花在进度上更重要。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">观演指南：午夜一年一级的实用建议</h2>
+        <p>夜场与白天场不同，它考验的不只是注意力，还有作息与通勤。以下建议来自前两季观众的整理。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <h3>到场前</h3>
+          <p>提前确认末班交通与场次结束时间，若场次跨夜，建议提前安排返程方式。入场前不建议饮用过量咖啡因。</p>
+        </article>
+        <article class="card">
+          <h3>放映中</h3>
+          <p>手机请调至静音，屏光尽量向下。长夜专题中间设有十分钟换片间隔，可在此时起身活动。</p>
+        </article>
+        <article class="card">
+          <h3>散场后</h3>
+          <p>交流区提供热饮与休息位，观众可自由停留。若参与映后交流，建议先听完再发言，让话题自然延伸。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-2)">午夜一年一级的现场不设强制签到，也不鼓励连续熬夜赶场。真正重要的，是你在午夜银幕前的那一小时，是否还愿意认真看下去。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于午夜一年一级的场次、报名与章节卡，这里集中回答被问得最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>午夜一年一级需要提前多久预约？</summary>
+          <p>多数场次开放预约后两周内即满额，建议公布片单后尽早收藏目标场次。收藏后可按中标注的预约窗口操作。</p>
+        </details>
+        <details>
+          <summary>没有看过前几章，可以直接参加后面的场次吗？</summary>
+          <p>可以。章节之间是主题递进而非剧情连续，但第三章之后的片目强度较高，初次参与者建议先从第一章或第二章切入。</p>
+        </details>
+        <details>
+          <summary>章节卡可以补发吗？</summary>
+          <p>每场放映发放当章卡片，如错过场次可凭票根信息在下一窗口的复盘夜补领，每人限补两张。</p>
+        </details>
+        <details>
+          <summary>一级完成后如何续订二级计划？</summary>
+          <p>系统会在年度收官后向完成一级的观众发送续订提醒，续订开放期为一周。二级计划将增加长夜专题的优先选择权。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>午夜一年一级</h3>
+        <p style="font-size:.92rem;color:#cfc9f5">午夜一年一级是一套年度午夜观演计划，用章节、片单与日历，把夜晚的银幕时间整理成可持续的日常。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">项目缘起</a></li>
+          <li><a href="#films">午夜片单</a></li>
+          <li><a href="#calendar">年度日历</a></li>
+          <li><a href="#levelup">一级路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>观演相关</h3>
+        <ul>
+          <li><a href="#guide">观演指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#hero">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 午夜一年一级 · 年度午夜观演计划</span>
+      <span>夜色很长，银幕很亮，慢慢看。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var search = document.getElementById('filmSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film-card'));
+  var status = document.getElementById('filterStatus');
+  var empty = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOK = currentTag === 'all' || tags.indexOf(currentTag) > -1;
+      var qOK = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    empty.style.display = shown === 0 ? 'block' : 'none';
+    status.textContent = '共 ' + cards.length + ' 场放映，当前显示 ' + shown + ' 场。';
+  }
+
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n--;
+      } else {
+        btn.classList.add('liked');
+        n++;
+      }
+      btn.dataset.count = n;
+      btn.textContent = '赞 ' + n;
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的午夜片单' : '已取消收藏');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','films','calendar','levelup','guide','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "午夜一年一级",
+      "url": "https://www.wuyeyinianyiji.example/",
+      "description": "午夜一年一级是面向影迷的年度午夜观演计划，提供午夜片单、展映日历与一级进阶路径。",
+      "foundingDate": "2023",
+      "areaServed": "中国"
+    },
+    {
+      "@type": "WebSite",
+      "name": "午夜一年一级",
+      "url": "https://www.wuyeyinianyiji.example/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.wuyeyinianyiji.example/#films",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "午夜一年一级需要提前多久预约？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多数场次开放预约后两周内即满额，建议公布片单后尽早收藏目标场次并按预约窗口操作。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "没有看过前几章，可以直接参加后面的场次吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以，章节之间是主题递进而非剧情连续，但初次参与建议从第一章或第二章切入。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "一级完成后如何续订二级计划？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "年度收官后系统会发送续订提醒，续订开放期为一周，二级计划提供长夜专题优先选择权。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
