@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>99老精品传奇_复古传奇复古玩法_经典老传奇攻略</title>
+<meta name="description" content="99老精品传奇带你重温经典复古传奇玩法，收录老精品传奇服资讯、职业攻略、经典地图与活动更新，适合喜爱复古老传奇的玩家参考。">
+<meta name="keywords" content="99老精品传奇,复古传奇,老传奇攻略,经典传奇">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7a2e1d;
+  --brand-2:#b3471f;
+  --brand-3:#e0743a;
+  --ink:#1d1b1a;
+  --ink-2:#4a4542;
+  --ink-3:#7d7570;
+  --paper:#f7f3ee;
+  --card:#fffdfb;
+  --line:#e6ddd4;
+  --gold:#c79a4b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(58,32,18,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,#5e2314,#8a3a1b 60%,#b3471f);
+  color:#fbeade;font-size:.82rem;letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar strong{color:#ffd79a}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,253,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand)}
+.logo .mark{
+  width:2.15rem;height:2.15rem;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand-3));color:#fff;font-size:.9rem;box-shadow:var(--shadow)
+}
+.logo span small{display:block;font-size:.68rem;color:var(--ink-3);font-weight:500;letter-spacing:.12em}
+nav.main ul{display:flex;gap:.35rem;align-items:center}
+nav.main a{
+  display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.22s ease;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#f2e6dc;color:var(--brand);outline:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.burger{
+  display:none;width:2.6rem;height:2.4rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;position:relative;
+}
+.burger span{position:absolute;left:50%;transform:translateX(-50%);width:1.15rem;height:2px;background:var(--brand);transition:.25s}
+.burger span:nth-child(1){top:.75rem}
+.burger span:nth-child(2){top:1.15rem}
+.burger span:nth-child(3){top:1.55rem}
+.burger[aria-expanded="true"] span:nth-child(1){top:1.15rem;transform:translateX(-50%) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){top:1.15rem;transform:translateX(-50%) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(180deg,#2a1710 0%,#4c2413 55%,#6b3218 100%);
+  color:#fdf3ea;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 70% at 82% 18%,rgba(224,116,58,.38),transparent 62%),
+             radial-gradient(50% 60% at 8% 90%,rgba(199,154,75,.28),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.badge-line{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,215,154,.4);color:#ffd79a;padding:.28rem .85rem;border-radius:999px;font-size:.8rem;letter-spacing:.08em}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.05rem);margin:1rem 0 .9rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffc576}
+.hero p.lead{color:#f0ddcd;font-size:clamp(.95rem,1.5vw,1.06rem);max-width:44rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.75rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:700;
+  font-family:inherit;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:linear-gradient(120deg,#c04a20,#e0743a);color:#fff;box-shadow:0 12px 26px rgba(180,70,31,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(180,70,31,.5)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#ffe1c3;border:1px solid rgba(255,215,154,.5)}
+.btn-ghost:hover{background:rgba(255,215,154,.18)}
+.btn:focus-visible{outline:3px solid #ffd79a;outline-offset:2px}
+.hero-stats{display:flex;gap:clamp(1rem,4vw,2.4rem);margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffc576;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#d9c2b0;letter-spacing:.04em}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:0 22px 50px rgba(0,0,0,.45);border:1px solid rgba(255,215,154,.28)}
+.hero-visual .tag{
+  position:absolute;left:-.6rem;bottom:-.6rem;background:#fffdfb;color:var(--brand);
+  padding:.7rem 1rem;border-radius:12px;font-weight:800;font-size:.86rem;box-shadow:var(--shadow);
+}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.kicker{color:var(--brand-2);font-weight:800;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:.5rem 0 .7rem}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* 特色卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.35rem 1.5rem;box-shadow:0 4px 16px rgba(58,32,18,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#dcc3ae}
+.card .ico{width:2.7rem;height:2.7rem;border-radius:11px;display:grid;place-items:center;font-size:1.15rem;background:#f6e6da;color:var(--brand);margin-bottom:.85rem}
+.card h3{font-size:1.08rem;margin-bottom:.45rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* 服务器列表筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:.2s ease;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-row input{
+  flex:1 1 240px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-family:inherit;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search-row input::placeholder{color:var(--ink-3)}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(224,116,58,.18)}
+.empty-tip{display:none;padding:1.4rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+.srv-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:1.1rem}
+.srv{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.srv:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.srv-head{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem}
+.srv-head h3{font-size:1.06rem}
+.srv .dial{font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);padding:.16rem .6rem;border-radius:6px;white-space:nowrap}
+.srv .meta{font-size:.85rem;color:var(--ink-3);display:flex;gap:.75rem;flex-wrap:wrap}
+.srv p{font-size:.9rem;color:var(--ink-2);margin:0}
+.srv .ops{display:flex;gap:.5rem;margin-top:auto;padding-top:.55rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.42rem .8rem;font-size:.83rem;
+  font-weight:700;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini.on{background:#f6e6da;border-color:var(--brand-3);color:var(--brand)}
+.mini:focus-visible{outline:2px solid var(--brand-3);outline-offset:2px}
+
+/* 攻略图文 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.bullets{margin-top:1rem;display:grid;gap:.65rem}
+.bullets li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-2)}
+.bullets li b{color:var(--ink)}
+.dot{flex:0 0 auto;width:.6rem;height:.6rem;border-radius:50%;background:var(--brand-3);margin-top:.55rem}
+
+/* 时间线 */
+.timeline{position:relative;display:grid;gap:1rem}
+.tl-item{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.25rem;
+}
+.tl-item .date{font-size:.78rem;font-weight:800;color:var(--brand-2);letter-spacing:.06em}
+.tl-item h3{font-size:1.02rem;margin:.3rem 0 .35rem}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#faf2ea}
+.faq-q:focus-visible{outline:2px solid var(--brand-3);outline-offset:-2px}
+.faq-q .plus{flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:#f6e6da;color:var(--brand);display:grid;place-items:center;font-size:.95rem;line-height:1;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* 评论/反馈区 */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.1rem,3vw,1.7rem)}
+.comment{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:none}
+.avatar{flex:0 0 auto;width:2.3rem;height:2.3rem;border-radius:50%;background:linear-gradient(140deg,var(--brand-2),var(--brand-3));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.comment .name{font-weight:700;font-size:.92rem}
+.comment .time{font-size:.76rem;color:var(--ink-3);margin-left:.5rem}
+.comment p{margin:.2rem 0 .35rem;font-size:.92rem;color:var(--ink-2)}
+.hidden-comment{display:none}
+
+/* 页脚 */
+footer.site{
+  background:linear-gradient(180deg,#2a1710,#1d100a);color:#d8c4b4;
+  padding:clamp(2.2rem,5vw,3.2rem) 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.2rem,4vw,2.4rem)}
+footer h3{color:#ffd79a;font-size:1rem;margin-bottom:.7rem}
+footer p,footer li{font-size:.88rem;color:#c3ad9d;line-height:1.9}
+footer a{color:#e5c9ac}
+footer a:hover{color:#ffd79a}
+.foot-bottom{border-top:1px solid rgba(255,215,154,.18);margin-top:1.8rem;padding-top:1.1rem;font-size:.8rem;color:#9c8779;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.share-row{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.7rem}
+.share-row .mini{background:rgba(255,255,255,.07);border-color:rgba(255,215,154,.3);color:#ffd79a}
+.share-row .mini:hover{background:rgba(255,215,154,.2)}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fffdfb;color:var(--brand);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand);color:#fff}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);z-index:100;
+  background:#2a1710;color:#ffe1c3;padding:.72rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s ease;box-shadow:0 14px 34px rgba(0,0,0,.35);
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:560px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fffdfb;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:0 18px 30px rgba(58,32,18,.12);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:.2rem}
+  nav.main a{padding:.7rem .9rem;border-radius:10px}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div>🕹 99老精品传奇 · 复古经典玩法持续更新，每日维护公告</div>
+    <div>更新时间：<strong>2026年12月24日</strong></div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="99老精品传奇 首页">
+      <span class="mark">99</span>
+      <span>99老精品传奇<small>CLASSIC RETRO</small></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主要导航">
+      <ul>
+        <li><a href="#feature" class="active">经典特色</a></li>
+        <li><a href="#servers">服务器查询</a></li>
+        <li><a href="#guide">玩法攻略</a></li>
+        <li><a href="#news">动态公告</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">玩家反馈</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge-line">★ 复古版本 · 老玩家熟悉的节奏</span>
+        <h1 id="hero-title">99老精品传奇：回到<em>最初的那张地图</em></h1>
+        <p class="lead">99老精品传奇专注还原经典复古传奇的数值、爆率与手感，保留手动跑图、面对面交易与行会攻城的原味体验。这里整理服务器动态、职业搭配思路、装备掉落参考与老玩家互通的经验，帮助每一位回归的老玩家快速找到合适的服与稳定的节奏。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#servers">查看服务器</a>
+          <a class="btn btn-ghost" href="#guide">阅读攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12</b><span>在册经典版本</span></div>
+          <div><b>8年</b><span>社区经验积累</span></div>
+          <div><b>24h</b><span>公告与维护同步</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="99老精品传奇复古游戏场景与经典地图氛围展示" loading="lazy" width="900" height="600">
+        <span class="tag">原味数值 · 慢节奏</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature" aria-labelledby="feature-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CORE FEATURES</span>
+        <h2 id="feature-title">为什么老玩家依然选择99老精品传奇</h2>
+        <p>复古并不等于落后。99老精品传奇在保留老版本骨架的同时，改进了连接稳定性与公告透明度，让怀旧体验更顺畅。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">⚔</div>
+          <h3>原味数值体系</h3>
+          <p>攻击力、防御与爆率回归经典区间，装备差距靠时间与配合拉开。杀怪有实感，升级有节奏，不会出现一步登天的膨胀数值。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🗺</div>
+          <h3>经典地图还原</h3>
+          <p>骷髅洞、蜈蚣洞、祖玛寺庙与沙巴克城完整保留，路线与刷新点熟悉可循，老玩家闭眼也能报出下一个拐角。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🤝</div>
+          <h3>面对面交易文化</h3>
+          <p>坚持摆摊与当面交易，装备、材料的价值由玩家市场决定。稀有物品的出现往往伴随全服讨论，这是老传奇最鲜活的部分。</p>
+        </article>
+        <article class="card">
+          <div class="ico">🛡</div>
+          <h3>行会与攻城</h3>
+          <p>沙巴克攻城的攻防策略、时间安排与人员分工，是行会凝聚力的核心。99老精品传奇提供清晰的攻城日程与战报记录。</p>
+        </article>
+        <article class="card">
+          <div class="ico">📢</div>
+          <h3>公告公开透明</h3>
+          <p>维护时间、版本调整与活动规则统一公示，改动有据可查。对老玩家来说，稳定与诚信比花哨的噱头更值得信赖。</p>
+        </article>
+        <article class="card">
+          <div class="ico">👥</div>
+          <h3>老玩家社区</h3>
+          <p>组队、换货、问路与经验分享都在一个熟悉的圈子里完成。99老精品传奇的社区氛围，让回归的人不至于成为孤身新手。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="servers" aria-labelledby="servers-title" style="background:#fffdfb;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SERVER INDEX</span>
+        <h2 id="servers-title">99老精品传奇服务器检索</h2>
+        <p>按版本类型筛选或输入名称快速查找，结果实时更新。点击收藏可标记你常驻的服务器，方便下次回访。</p>
+      </div>
+
+      <div class="search-row">
+        <input id="srvSearch" type="search" placeholder="输入服务器名称，例如：暮光、祖玛、复古" aria-label="搜索服务器名称">
+        <button class="btn btn-primary" id="resetFilter" type="button">重置筛选</button>
+      </div>
+
+      <div class="filter-bar" id="chipBar" role="group" aria-label="版本类型筛选">
+        <button class="chip active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="复古" aria-pressed="false">复古</button>
+        <button class="chip" data-tag="微变" aria-pressed="false">微变</button>
+        <button class="chip" data-tag="合击" aria-pressed="false">合击</button>
+        <button class="chip" data-tag="怀旧" aria-pressed="false">怀旧</button>
+      </div>
+
+      <div class="srv-list" id="srvList">
+        <article class="srv" data-tag="复古" data-name="暮光复古一区">
+          <div class="srv-head"><h3>暮光复古一区</h3><span class="dial">复古</span></div>
+          <div class="meta"><span>开区：2026-11-18</span><span>线路：三线</span></div>
+          <p>数值贴近经典版本，前期靠蜈蚣洞过渡，中期祖玛寺庙组队为主。掉落节奏平稳，适合喜欢慢慢积累的老玩家。</p>
+          <div class="ops">
+            <button class="mini like" type="button">👍 点赞 <span class="num">128</span></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="srv" data-tag="怀旧" data-name="老城怀旧二区">
+          <div class="srv-head"><h3>老城怀旧二区</h3><span class="dial">怀旧</span></div>
+          <div class="meta"><span>开区：2026-10-06</span><span>线路：双线</span></div>
+          <p>主打老版本手感，跑图与手动交易体验完整。行会活跃度高，周末攻城氛围浓，适合有固定队伍的老玩家。</p>
+          <div class="ops">
+            <button class="mini like" type="button">👍 点赞 <span class="num">96</span></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="srv" data-tag="微变" data-name="赤炎微变三区">
+          <div class="srv-head"><h3>赤炎微变三区</h3><span class="dial">微变</span></div>
+          <div class="meta"><span>开区：2026-12-02</span><span>线路：四线</span></div>
+          <p>在经典基础上小幅优化成长曲线，单人也能推进主线。适合时间零散、但仍想保留老传奇节奏的上班族玩家。</p>
+          <div class="ops">
+            <button class="mini like" type="button">👍 点赞 <span class="num">154</span></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="srv" data-tag="合击" data-name="沙城合击四区">
+          <div class="srv-head"><h3>沙城合击四区</h3><span class="dial">合击</span></div>
+          <div class="meta"><span>开区：2026-09-21</span><span>线路：三线</span></div>
+          <p>强调双人配合与走位，团战节奏紧凑。攻城规则清晰，战前就能明确分工，适合喜欢配合与对抗的玩家。</p>
+          <div class="ops">
+            <button class="mini like" type="button">👍 点赞 <span class="num">87</span></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="srv" data-tag="复古" data-name="祖玛复古五区">
+          <div class="srv-head"><h3>祖玛复古五区</h3><span class="dial">复古</span></div>
+          <div class="meta"><span>开区：2026-12-15</span><span>线路：双线</span></div>
+          <p>新开复古版本，装备与材料价格处于观察期。练级点分流合理，前期抢怪压力较小，适合此时入坑的玩家。</p>
+          <div class="ops">
+            <button class="mini like" type="button">👍 点赞 <span class="num">63</span></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="srv" data-tag="怀旧" data-name="苍穹怀旧六区">
+          <div class="srv-head"><h3>苍穹怀旧六区</h3><span class="dial">怀旧</span></div>
+          <div class="meta"><span>开区：2026-08-30</span><span>线路：三线</span></div>
+          <p>运营时间较长，物价与队伍结构相对成熟。新人入服容易找到组队伙伴，老手则更看重这里的稳定交易环境。</p>
+          <div class="ops">
+            <button class="mini like" type="button">👍 点赞 <span class="num">112</span></button>
+            <button class="mini fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的服务器，请尝试其他关键词或切换版本类型。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PLAY GUIDE</span>
+        <h2 id="guide-title">新手与回归玩家的推进思路</h2>
+        <p>老传奇讲究节奏与取舍。以下内容围绕职业选择、地图路线与装备获取展开，帮助你在99老精品传奇中少走弯路。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3 style="font-size:1.25rem;margin-bottom:.6rem">职业与定位：先想清楚再出发</h3>
+          <p style="color:var(--ink-2);margin:.2rem 0 .5rem">战士在前中期依赖装备与队友配合，抗压与收割能力突出；道士续航稳定，是长期积累玩家最稳的选择；法师在清怪效率上占优，但需要走位意识。三个职业没有绝对强弱，关键在于队伍中的位置和时间投入。</p>
+          <ul class="bullets">
+            <li><span class="dot"></span><span><b>战士：</b>跟团推进稳、单挑吃力，前中期别硬拼，多跟随行会活动。</span></li>
+            <li><span class="dot"></span><span><b>道士：</b>打宝与续航平衡，单人时间多时更适合长远经营。</span></li>
+            <li><span class="dot"></span><span><b>法师：</b>清图快、吃走位，组队时注意站位与血量管理。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="99老精品传奇复古地图与组队练级场景示意" loading="lazy" width="900" height="600">
+      </div>
+
+      <div class="split" style="margin-top:clamp(1.6rem,4vw,3rem)">
+        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=900&q=70" alt="经典传奇装备掉落与交易市场氛围展示" loading="lazy" width="900" height="600">
+        <div>
+          <h3 style="font-size:1.25rem;margin-bottom:.6rem">地图路线与装备获取节奏</h3>
+          <p style="color:var(--ink-2);margin:.2rem 0 .5rem">前期以骷髅洞和蜈蚣洞打基础装备，中期进入祖玛寺庙处理组队掉落，后期围绕沙巴克与高级地图展开。99老精品传奇的爆率设计偏稳，重复刷图是常态，合理规划路线比盲目冲图更划算。</p>
+          <ul class="bullets">
+            <li><span class="dot"></span><span><b>前十级：</b>熟悉操作与药水消耗，先保证生存再谈效率。</span></li>
+            <li><span class="dot"></span><span><b>中段：</b>以组队为主，装备流通比单打独斗更快成型。</span></li>
+            <li><span class="dot"></span><span><b>后期：</b>关注行会活动与攻城安排，参与度决定收益上限。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title" style="background:#fffdfb;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">UPDATES</span>
+        <h2 id="news-title">99老精品传奇近期动态</h2>
+        <p>整理近期的维护说明、活动安排与版本观察，方便玩家提前安排上线时间。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <span class="date">2026-12-22</span>
+          <h3>周末攻城日程公布</h3>
+          <p>本周攻城安排在周六晚间，多条线路统一时间。建议行会提前确认人员分工，避免集合时间错位导致防守空档。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026-12-16</span>
+          <h3>祖玛复古五区开区观察</h3>
+          <p>新区物价仍处于形成阶段，前期装备与材料的换手速度较快。有意入坑的玩家可先观察几天，再决定长期投入方向。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026-12-10</span>
+          <h3>线路稳定性优化说明</h3>
+          <p>针对高峰时段连接波动问题完成线路调整，并公开优化内容。老玩家反馈的延迟与掉线情况已明显减少，后续仍会持续跟进。</p>
+        </article>
+        <article class="tl-item">
+          <span class="date">2026-12-03</span>
+          <h3>经典地图活动回顾</h3>
+          <p>蜈蚣洞与祖玛寺庙的限时活动吸引了不少老玩家回归，组队氛围活跃。活动结束后，相关掉落节奏已恢复常规设定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于99老精品传奇的版本选择、时间投入与玩家反馈，集中回答以下高频问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>老玩家回归应该先选哪类版本？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>时间比较完整、喜欢慢节奏积累的，优先看复古与怀旧版本；时间零散但希望推进顺滑的，可以选择微变版本。建议结合自身作息和固定队伍情况决定，而不是只看开区时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>99老精品传奇的装备获取难度如何？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>整体偏稳，靠重复刷图和组队协作逐步成型，不存在一步到位的情况。稀有物品出现频率较低，但可以通过行会活动与交易市场获得，耐心比运气更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>单人玩家会不会很难融入？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>不会。社区里有不少单人起步的玩家，组队信息与换货需求都很活跃。选择一个活跃行会或常驻地图，很快就能找到固定搭档，尤其是道士和法师搭配更容易组建稳定队伍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>如何在99老精品传奇中判断服务器是否适合长期投入？</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>可以观察三点：公告是否定期更新、交易市场是否活跃、行会活动是否规律。三项都稳定的版本，通常更适合长期经营，也能减少中途换服的重复成本。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="community-title" style="background:#fffdfb;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">COMMUNITY</span>
+        <h2 id="community-title">玩家反馈与经验分享</h2>
+        <p>来自社区的真实反馈，节选与99老精品传奇相关的讨论内容。</p>
+      </div>
+      <div class="panel">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div>
+            <span class="name">林间旧刀</span><span class="time">2026-12-19</span>
+            <p>从怀旧二区开区就在，最看重的是数值没乱改。刷图虽然慢，但每一件事都有意义，行会活动也组织得清楚。</p>
+            <button class="mini like" type="button">👍 点赞 <span class="num">41</span></button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">陈</div>
+          <div>
+            <span class="name">陈皮道长</span><span class="time">2026-12-15</span>
+            <p>道士单刷祖玛确实需要耐心，但换来的装备很实在。交易市场活跃，换货不用等太久，这点对回归玩家很友好。</p>
+            <button class="mini like" type="button">👍 点赞 <span class="num">33</span></button>
+          </div>
+        </div>
+        <div class="comment hidden-comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div>
+            <span class="name">周三是沙城</span><span class="time">2026-12-08</span>
+            <p>合击版本配合讲究，攻城战前要先说清谁负责卡位。队伍磨合之后，团战体验比单人刷图有意思得多。</p>
+            <button class="mini like" type="button">👍 点赞 <span class="num">28</span></button>
+          </div>
+        </div>
+        <div class="comment hidden-comment">
+          <div class="avatar" aria-hidden="true">苏</div>
+          <div>
+            <span class="name">苏州北门</span><span class="time">2026-12-01</span>
+            <p>公告更新及时，维护时间会提前说清楚，不用瞎猜。老传奇最怕的就是规则不透明，这点做得不错。</p>
+            <button class="mini like" type="button">👍 点赞 <span class="num">19</span></button>
+          </div>
+        </div>
+        <div style="margin-top:1rem">
+          <button class="btn btn-primary" id="moreComment" type="button">展开更多反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>99老精品传奇</h3>
+        <p>专注经典复古传奇的玩法整理与服务器索引，为老玩家提供稳定的信息参考。内容围绕复古版本、组队攻略与活动动态展开，帮助玩家找回熟悉的节奏。</p>
+        <div class="share-row">
+          <button class="mini" id="copyLink" type="button">🔗 复制页面链接</button>
+          <button class="mini" id="shareTip" type="button">📮 分享提示</button>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#feature">经典特色</a></li>
+          <li><a href="#servers">服务器查询</a></li>
+          <li><a href="#guide">玩法攻略</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>玩家须知</h3>
+        <ul>
+          <li>理性安排游戏时间</li>
+          <li>警惕任何私下交易风险</li>
+          <li>以官方公告信息为准</li>
+          <li>未成年人请在监护下了解</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 99老精品传奇 · 复古经典玩法信息整理</span>
+      <span>页面内容更新于 2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"99老精品传奇",
+  "url":"https://example.com/99laojingpinchuanqi",
+  "inLanguage":"zh-CN",
+  "description":"99老精品传奇整理经典复古传奇玩法、服务器资讯与职业攻略，为喜爱老传奇的玩家提供参考。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"99老精品传奇"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger'),nav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+  window.addEventListener('resize',function(){
+    if(window.innerWidth>768 && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function setActive(){
+    var pos=window.scrollY+120,idx=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) idx=i; });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* 服务器筛选 + 搜索 */
+  var srvList=document.getElementById('srvList');
+  var cards=Array.prototype.slice.call(srvList.querySelectorAll('.srv'));
+  var chipBar=document.getElementById('chipBar');
+  var chips=Array.prototype.slice.call(chipBar.querySelectorAll('.chip'));
+  var searchInput=document.getElementById('srvSearch');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOK=(currentTag==='all')||c.dataset.tag===currentTag;
+      var kwOK=!kw||c.dataset.name.toLowerCase().indexOf(kw)>-1||c.dataset.tag.indexOf(kw)>-1;
+      var ok=tagOK&&kwOK;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('resetFilter').addEventListener('click',function(){
+    searchInput.value='';
+    currentTag='all';
+    chips.forEach(function(c){
+      var isAll=c.dataset.tag==='all';
+      c.classList.toggle('active',isAll);
+      c.setAttribute('aria-pressed',isAll?'true':'false');
+    });
+    applyFilter();
+    toast('筛选条件已重置');
+  });
+
+  /* 点赞 & 收藏（事件委托） */
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.like');
+    if(btn){
+      var num=btn.querySelector('.num'),v=parseInt(num.textContent,10)||0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        num.textContent=String(v-1);
+      }else{
+        btn.classList.add('on');
+        num.textContent=String(v+1);
+        toast('已点赞，感谢支持');
+      }
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      var on=fav.classList.toggle('on');
+      fav.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入你的收藏列表':'已取消收藏');
+    }
+  });
+
+  /* FAQ 手风琴 */
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight='0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight=a.scrollHeight+'px';
+      }
+    });
+  });
+
+  /* 展开更多评论 */
+  var moreBtn=document.getElementById('moreComment');
+  moreBtn.addEventListener('click',function(){
+    var hidden=document.querySelectorAll('.hidden-comment');
+    var expanded=moreBtn.dataset.expanded==='1';
+    hidden.forEach(function(c){ c.style.display=expanded?'none':'block'; });
+    moreBtn.dataset.expanded=expanded?'0':'1';
+    moreBtn.textContent=expanded?'展开更多反馈':'收起反馈';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){fallbackCopy(url);});
+    }else{ fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{ document.execCommand('copy'); toast('页面链接已复制'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'99老精品传奇',text:'经典复古传奇玩法与服务器索引',url:location.href})
+        .catch(function(){toast('可点击“复制页面链接”分享给好友');});
+    }else{
+      toast('可点击“复制页面链接”分享给好友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
